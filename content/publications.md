@@ -1,6 +1,7 @@
 ## Journal Articles
 
-1. A. Kumar and P. V. Reddy. [Solution sets for inverse infinite-horizon linear-quadratic descriptor differential games](https://ieeexplore.ieee.org/document/11557333), IEEE Control Systems Letters (L-CSS), 2026.
+1. A. Kumar and P. V. Reddy. [Inverse problems for open-loop Nash equilibria that admit feedback synthesis in infinite-horizon linear-quadratic differential games](https://doi.org/10.1016/j.sysconle.2026.106665), Systems & Control Letters, 2027.
+2. A. Kumar and P. V. Reddy. [Solution sets for inverse infinite-horizon linear-quadratic descriptor differential games](https://ieeexplore.ieee.org/document/11557333), IEEE Control Systems Letters (L-CSS), 2026.
 
 ## Conference and Workshop Presentations
 
